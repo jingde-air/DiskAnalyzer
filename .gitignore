@@ -1,0 +1,18 @@
+# 忽略 Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略虚拟环境
+.venv/
+venv/
+ENV/
+
+# 忽略打包生成的文件 (因为 exe 太大，通常不放代码仓库，或者去 Releases 发布)
+build/
+dist/
+*.spec
+
+# 忽略 IDE 的配置文件
+.idea/
+.vscode/
